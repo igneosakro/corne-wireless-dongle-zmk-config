@@ -128,12 +128,14 @@
                 combo_lgui {
                     timeout-ms = <50>;
                     key-positions = <KEY_LALT KEY_LCTRL>;
+                    slow-release;
                     bindings = <&kp LGUI>;
                     layers = <BASE RETRO NUMBERS FUNCTION>;
                 };
                 combo_ralt {
                     timeout-ms = <50>;
                     key-positions = <KEY_DEL KEY_LCTRL>;
+                    slow-release;
                     bindings = <&kp RALT>;
                     layers = <BASE RETRO NUMBERS FUNCTION>;
                 };
