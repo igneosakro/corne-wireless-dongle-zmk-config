@@ -16,7 +16,7 @@
 #define BASE 0
 #define RETRO 1
 #define NUMBERS 2
-#define NUM 3
+#define NUM 2
 #define FUNCTION 3
 #define FUNC 3
 #define SYMBOLS 4
