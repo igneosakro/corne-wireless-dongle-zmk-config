@@ -134,7 +134,7 @@
                 };
                 combo_ralt {
                     timeout-ms = <50>;
-                    key-positions = <KEY_DEL KEY_LCTRL>;
+                    key-positions = <KEY_DEL KEY_RCTRL>;
                     slow-release;
                     bindings = <&kp RALT>;
                     layers = <BASE RETRO NUMBERS FUNCTION>;
