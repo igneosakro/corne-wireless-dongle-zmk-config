@@ -2,15 +2,15 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
-    - name: bwshockley                            # <--- add this
-      url-base: https://github.com/bwshockley     # <--- and this
+    - name: carrefinho                            # <--- add this
+      url-base: https://github.com/carrefinho     # <--- and this
   projects:
     - name: zmk
       remote: zmkfirmware
       revision: main
       import: app/west.yml
     - name: prospector-zmk-module                 # <--- and these
-      remote: bwshockley                          # <---
+      remote: carrefinho                          # <---
       revision: feat/new-status-screens           # <---
   self:
     path: config
