@@ -6,11 +6,6 @@ include:
   - board: xiao_ble//zmk
     shield: corne_dongle prospector_adapter
     artifact-name: corne_dongle_xiao_ble
-
-  - board: xiao_ble//zmk
-    shield: corne_dongle prospector_adapter
-    snippet: studio-rpc-usb-uart nrf52840-nosd
-    artifact-name: cornix_dongle_xiao_ble_nosd
     
   # Add these cmake-args to the peripherals you wish to use with the dongle
   - board: nice_nano@2.0.0//zmk
